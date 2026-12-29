@@ -1,0 +1,10 @@
+{
+  "name": "The Edit \u2014 Personal Dashboard",
+  "short_name": "The Edit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f6",
+  "theme_color": "#29272b",
+  "description": "A private, local-first personal dashboard.",
+  "icons": []
+}

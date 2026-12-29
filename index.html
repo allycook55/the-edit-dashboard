@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#252326">
+  <meta name="description" content="A private, local-first personal dashboard.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Personal Dashboard</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>THE EDIT</strong><small>PERSONAL DASHBOARD</small></div></div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview">Overview</button>
+        <button class="nav-item" data-page="finances">Finances</button>
+        <button class="nav-item" data-page="career">Career</button>
+        <button class="nav-item" data-page="wellness">Wellness</button>
+        <button class="nav-item" data-page="experiences">Life experiences</button>
+        <button class="nav-item" data-page="planning">Planning</button>
+        <button class="nav-item" data-page="settings">Settings & backup</button>
+      </nav>
+      <div class="sidebar-note">PRIVATE BY DESIGN<br><span>Saved on this device</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><p class="eyebrow" id="today-label"></p><h1 id="page-title">Your overview</h1></div>
+        <div class="top-actions"><span class="local-pill"><i></i> Local storage</span></div>
+      </header>
+      <section id="page-content" aria-live="polite"></section>
+      <footer>THE EDIT <span>·</span> Your life, thoughtfully organized.</footer>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
